@@ -118,14 +118,3 @@ The results above were **condensed to make them readable**. The original working
 ---
 
 👽 ***Disclosure:*** *This text was worked out with the help of Claude, an AI assistant made by Anthropic. I read, tested and corrected every part of it before publishing. The choices are mine, and so is every mistake.*
-
----
-
-## 6. For Tien (not for posting)
-
-- 🔶 **The title.** Your idea was "SOURpath Research Overview". I used "Source paths in real archives: research overview", because "SOURpath" is our own shorthand and a reader new to the design may not know it. Other options: "Testing the source chain on real references", "What real source references look like". Your choice.
-- 🔶 **"Who did what"** in part 2 is written in your voice; please check that it says it the way you want.
-- 🔶 **The table of part 3** is my condensing of about 150 edge cases into 14 problems. The class of each row is my proposal, by the rule agreed on 26 Nov.
-- 🔶 **Part 4 ("What comes next")** mentions the field candidates without a link, because that list is still temporary.
-- **Your AI paragraph** stands at the end of part 2 ("What I learned"), with your changes of 15:30; the same paragraph goes into the main post (build 10017). The plugin on the tools page was checked on 27 Nov: https://gedcom.io/tools/ lists a "Claude Code plugin" (vaelen/gedcom-skills) for reading and updating GEDCOM 5.5.1 and 7.0 files.
-- **File names:** the research files are made with their version in the name, as always; you remove it before uploading. Inside the research files, the few mentions of other files in the text (not in the version histories) are now without version as well.
